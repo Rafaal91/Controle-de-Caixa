@@ -7,6 +7,11 @@ Esse projeto foi criado com o intuito de garantir controle de caixa para vendas 
 
 no primeiro momento está sendo utilizado somente por mim e minha esposa
 
+- Aplicação possui integração com SQflite para persistência de dados
+- possui correção de erros recorrentes no flutter
+- calculos corretos
+- facilidade no cadastro de novos produtos
+
 - [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
 - [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
 - [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
